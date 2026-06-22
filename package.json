@@ -1,0 +1,10 @@
+{
+  "name": "meridian-coffee",
+  "version": "1.0.0",
+  "description": "Meridian Coffee Roasters — premium single-origin coffee ecommerce site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian — Coffee, caught at its peak.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg class="grain" aria-hidden="true">
+  <filter id="noiseFilter">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
+</svg>
+
+<nav id="nav">
+  <div class="logo">MERIDIAN <span>coffee</span></div>
+  <div class="nav-links">
+    <a href="#lots">Shop</a>
+    <a href="#timeline">Sourcing</a>
+    <a href="#quote">Reviews</a>
+    <a href="#footer">Subscriptions</a>
+  </div>
+  <div class="nav-icons">
+    <a href="#lots" class="cart-btn">Cart <span class="cart-count">0</span></a>
+    <a href="#lots" class="nav-cta">Shop roasts</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-mesh"></div>
+  <svg class="hero-curve" viewBox="0 0 600 360" aria-hidden="true">
+    <path d="M10,300 C120,300 140,80 230,80 C300,80 280,200 360,200 C430,200 420,40 520,40" />
+    <circle class="dot" cx="520" cy="40" r="4" fill="#E0703A"/>
+  </svg>
+  <div class="wrap hero-content">
+    <div class="eyebrow"><span class="pip"></span> LOT 014 — DIRECT TRADE — ROASTED THIS WEEK</div>
+    <h1>
+      <span class="word" style="animation-delay:.15s">Coffee,</span>
+      <span class="word" style="animation-delay:.27s">caught</span>
+      <span class="word" style="animation-delay:.39s">at</span>
+      <span class="word" style="animation-delay:.51s">its</span>
+      <br>
+      <span class="word" style="animation-delay:.63s"><em>peak.</em></span>
+    </h1>
+    <p class="lead">We buy direct from growers, roast in batches under 12kg, and ship within 48 hours — so every cup tastes like the morning it was picked.</p>
+    <div class="hero-actions">
+      <a href="#lots" class="btn-primary">Shop this week's roast</a>
+      <a href="#timeline" class="btn-ghost">See our sourcing →</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span class="line"></span> SCROLL</div>
+</header>
+
+<section class="statement">
+  <div class="wrap">
+    <h2 class="reveal serif">
+      Most coffee sits in a warehouse for months before it reaches you.
+      We think flavor has a <span class="hl-rust">shelf life</span> — so we roast to order,
+      in small batches, and ship the <span class="hl-olive">same day.</span>
+    </h2>
+    <div class="tag"><span class="pip"></span> NO WAREHOUSES. NO DISTRIBUTORS. NO MONTHS-OLD BEANS.</div>
+  </div>
+</section>
+
+<section class="products" id="lots">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="serif">This week's lots</h2>
+      <p>Three origins, three processes, roasted Tuesday. Once a lot sells out, it's gone for good.</p>
+    </div>
+    <div class="lots">
+
+      <div class="lot-card reveal">
+        <div class="lot-num mono">LOT 014</div>
+        <div class="glyph">
+          <svg viewBox="0 0 300 130" preserveAspectRatio="none">
+            <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#C2531F" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#C2531F" stop-opacity="0"/>
+            </linearGradient></defs>
+            <polyline points="0,90 40,70 80,85 120,40 160,60 200,20 240,45 300,10" fill="none" stroke="#E0703A" stroke-width="1.5"/>
+            <polygon points="0,90 40,70 80,85 120,40 160,60 200,20 240,45 300,10 300,130 0,130" fill="url(#g1)"/>
+          </svg>
+        </div>
+        <h3 class="serif">Yirgacheffe</h3>
+        <div class="origin">Gedeo Zone, Ethiopia</div>
+        <div class="spec-table mono">
+          <div><span>ALTITUDE</span><span>1,950m</span></div>
+          <div><span>PROCESS</span><span>Washed</span></div>
+          <div><span>NOTES</span><span>Jasmine · Citrus</span></div>
+          <div><span>ROASTED</span><span>06.19.26</span></div>
+        </div>
+        <div class="lot-footer">
+          <div class="lot-price serif">$24</div>
+          <button class="add-btn mono" onclick="addToCart(this)">ADD TO CART</button>
+        </div>
+      </div>
+
+      <div class="lot-card reveal">
+        <div class="lot-num mono">LOT 022</div>
+        <div class="glyph">
+          <svg viewBox="0 0 300 130" preserveAspectRatio="none">
+            <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#8A9A6B" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#8A9A6B" stop-opacity="0"/>
+            </linearGradient></defs>
+            <polyline points="0,60 40,75 80,50 120,65 160,30 200,50 240,25 300,40" fill="none" stroke="#A9B98A" stroke-width="1.5"/>
+            <polygon points="0,60 40,75 80,50 120,65 160,30 200,50 240,25 300,40 300,130 0,130" fill="url(#g2)"/>
+          </svg>
+        </div>
+        <h3 class="serif">Huila</h3>
+        <div class="origin">Huila Department, Colombia</div>
+        <div class="spec-table mono">
+          <div><span>ALTITUDE</span><span>1,700m</span></div>
+          <div><span>PROCESS</span><span>Honey</span></div>
+          <div><span>NOTES</span><span>Red Apple · Caramel</span></div>
+          <div><span>ROASTED</span><span>06.19.26</span></div>
+        </div>
+        <div class="lot-footer">
+          <div class="lot-price serif">$22</div>
+          <button class="add-btn mono" onclick="addToCart(this)">ADD TO CART</button>
+        </div>
+      </div>
+
+      <div class="lot-card reveal">
+        <div class="lot-num mono">LOT 031</div>
+        <div class="glyph">
+          <svg viewBox="0 0 300 130" preserveAspectRatio="none">
+            <defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#C2531F" stop-opacity="0.4"/>
+              <stop offset="100%" stop-color="#8A9A6B" stop-opacity="0.15"/>
+            </linearGradient></defs>
+            <polyline points="0,40 40,55 80,30 120,50 160,20 200,45 240,15 300,35" fill="none" stroke="#E0703A" stroke-width="1.5"/>
+            <polygon points="0,40 40,55 80,30 120,50 160,20 200,45 240,15 300,35 300,130 0,130" fill="url(#g3)"/>
+          </svg>
+        </div>
+        <h3 class="serif">Toraja</h3>
+        <div class="origin">Sulawesi, Indonesia</div>
+        <div class="spec-table mono">
+          <div><span>ALTITUDE</span><span>1,500m</span></div>
+          <div><span>PROCESS</span><span>Wet-hulled</span></div>
+          <div><span>NOTES</span><span>Dark Cherry · Cedar</span></div>
+          <div><span>ROASTED</span><span>06.19.26</span></div>
+        </div>
+        <div class="lot-footer">
+          <div class="lot-price serif">$23</div>
+          <button class="add-btn mono" onclick="addToCart(this)">ADD TO CART</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="timeline-sec" id="timeline">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 class="serif">Harvest to cup</h2>
+      <p>Every lot follows the same clock. Fourteen days, start to finish — no exceptions.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-step reveal"><div class="day mono">D0</div><h4>Picked</h4><p>Cherries hand-picked at peak ripeness, by lot.</p></div>
+      <div class="t-step reveal"><div class="day mono">D3</div><h4>Processed</h4><p>Washed, honey, or wet-hulled at the origin mill.</p></div>
+      <div class="t-step reveal"><div class="day mono">D9</div><h4>Arrives</h4><p>Green beans land at our roastery, still in cherry form.</p></div>
+      <div class="t-step reveal"><div class="day mono">D10</div><h4>Roasted</h4><p>Small batches, under 12kg, profiled per lot.</p></div>
+      <div class="t-step reveal"><div class="day mono">D11</div><h4>Shipped</h4><p>Sealed and shipped same-day, no warehousing.</p></div>
+      <div class="t-step reveal"><div class="day mono">D14</div><h4>In your cup</h4><p>Brewed within its two-week flavor window.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-sec" id="quote">
+  <div class="wrap reveal">
+    <div class="quote-mark">"</div>
+    <h2>It tastes like someone actually cared when they picked it. I didn't know coffee could taste like fruit until Lot 014.</h2>
+    <div class="quote-by">A. Reyes — <span>subscriber since Lot 003</span></div>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="logo">MERIDIAN <span>coffee</span></div>
+        <p>Small-batch, direct-trade coffee, roasted to order in under 14 days from harvest. No warehouses, no subscriptions you forgot about.</p>
+      </div>
+      <div class="foot-news">
+        <input type="email" placeholder="you@email.com" aria-label="Email address">
+        <button onclick="subscribe(this)">Notify me</button>
+      </div>
+    </div>
+    <div class="foot-cols" style="margin-top:56px;">
+      <div class="foot-col">
+        <h5 class="mono">SHOP</h5>
+        <a href="#lots">This week's lots</a>
+        <a href="#lots">Gift sets</a>
+        <a href="#lots">Equipment</a>
+      </div>
+      <div class="foot-col">
+        <h5 class="mono">LEARN</h5>
+        <a href="#timeline">Our sourcing</a>
+        <a href="#">Brew guides</a>
+        <a href="#">Roast log</a>
+      </div>
+      <div class="foot-col">
+        <h5 class="mono">COMPANY</h5>
+        <a href="#">About</a>
+        <a href="#">Wholesale</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="mono">© 2026 MERIDIAN COFFEE ROASTERS</span>
+      <span class="mono">ROASTED IN SMALL BATCHES, ALWAYS</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
